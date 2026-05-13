@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OPI.University.API/OPI.University.API.csproj" />
+  <Project Path="OPI.University.Application/OPI.University.Application.csproj" />
+  <Project Path="OPI.University.Domain/OPI.University.Domain.csproj" />
+  <Project Path="OPI.University.Infrastructure/OPI.University.Infrastructure.csproj" />
+</Solution>
